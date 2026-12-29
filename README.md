@@ -11,6 +11,15 @@ Desenvolvedor Backend com 2 anos de experiência na construção de sistemas, tr
 ## 🛠️ Tecnologias
 [![Tecnologias](https://skillicons.dev/icons?i=java,spring,mysql)](https://skillicons.dev)
 
+
+## 🚀 Projeto em destaque
+
+### [LembrAI](https://github.com/PedroJanneo/Lembra-AI)
+
+Plataforma de gerenciamento de cobranças com notificações automáticas via WhatsApp e integração com pagamentos online.
+
+`Java 21` `Spring Boot` `JPA` `MySQL` `Twilio` `Stripe`
+
 <!--
 ---
 
